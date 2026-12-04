@@ -205,6 +205,7 @@ A collection of LeetCode questions
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -337,6 +338,7 @@ A collection of LeetCode questions
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SayakGhosh006/DSA_by_Sayak/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
 | ------- |
